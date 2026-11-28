@@ -66,14 +66,64 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 </tr>
 </table>
 
+## At a glance
+
+| | MifBridge 1.4.0 |
+|---|---|
+| Unreal Engine | 4.27 and 5.3 to 5.8, editor plugin, Windows 64-bit |
+| Blender | 3.6 to 5.2 LTS, through the free MifBlender add-on |
+| Typed commands | 1,118 Unreal Engine endpoints and 428 Blender operations, 1,667 MCP tools in all |
+| MCP clients | Claude Code, Claude Desktop, Cursor, Codex and any other MCP client |
+| Safety | Every write read back; edits go through the editor's own undo; read, scratch and full modes set by a person |
+| Network | Listens on 127.0.0.1 only, and every request carries a token |
+| License | Paid, one-time, full source included. MifBlender is free, and its Blender add-on is MIT |
+
+The website lists every command and the test results behind each number:
+[all commands](https://mifshowcase.store/api-reference) · [supported versions](https://mifshowcase.store/engines).
+
 ## Get it
 
 - **MifBridge:** on [Fab](https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a) or on
   [mifshowcase.store](https://mifshowcase.store/store).
-- **MifBlender:** a free download from [mifshowcase.store/mifblender](https://mifshowcase.store/mifblender).
+- **MifBlender:** free, `pip install mifblender-mcp` or a download from
+  [mifshowcase.store/mifblender](https://mifshowcase.store/mifblender).
 
-The website lists the supported Unreal Engine and Blender versions and how many commands each part has,
-with the test results behind every number.
+## Install
+
+1. Install MifBridge from Fab into your engine, or put the store download at
+   `<YourProject>/Plugins/MifBridge/` and build your project's Editor target with the editor closed. Open the
+   editor: the plugin starts on its own and listens on `127.0.0.1:8791`.
+2. **Claude Code, one button:** in the editor's MifBridge panel, press **SETUP ▸ Set up Claude Code**. It
+   sets up a private Python environment for the server, installs its packages and registers the server
+   with Claude Code using the editor's own port and token.
+3. **Any other MCP client:** install the server's packages, then add it to the client's config.
+
+   ```bash
+   cd <YourProject>/Plugins/MifBridge/Content/Python/MifBridge/mcp-server
+   pip install -r requirements.txt
+   ```
+
+   ```json
+   {
+     "mcpServers": {
+       "mif-bridge": {
+         "command": "python",
+         "args": ["<YourProject>/Plugins/MifBridge/Content/Python/MifBridge/mcp-server/server.py"],
+         "env": {
+           "MIF_BRIDGE_URL": "http://127.0.0.1:8791/api",
+           "MIF_BRIDGE_TOKEN": "change-me-to-match-the-editor"
+         }
+       }
+     }
+   }
+   ```
+
+   For Cursor, Claude Desktop or Codex, `python Content/Python/MifBridge/setup_claude_code.py --project
+   <folder with the .uproject> --client cursor` writes that entry for you (`claude-desktop` or `codex` for
+   the others).
+
+Full steps: [installation](https://mifshowcase.store/docs/installation) ·
+[MCP server](https://mifshowcase.store/docs/mcp-server).
 
 ## About this repository
 
