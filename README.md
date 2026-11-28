@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://mifshowcase.store"><img src="media/banner.jpg" alt="MifBridge: AI for Unreal and Blender. Every change is checked." width="100%"></a>
+<a href="https://mifshowcase.store"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: AI for Unreal and Blender. Every change is checked." width="100%"></a>
 
 # MifBridge
 
@@ -43,20 +43,20 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/ue_nightcity.mp4?v=a26f1376bf"><img src="media/showcase/ue_nightcity.jpg" alt="A city lights up at dusk"></a><br><sub><b>Unreal Engine</b> · A city lights up at dusk</sub></td>
-<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/liquid.mp4?v=cc053f686c"><img src="media/showcase/liquid.jpg" alt="Liquid poured over a head, baked"></a><br><sub><b>Blender</b> · Liquid poured over a head, baked</sub></td>
+<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/ue_nightcity.mp4?v=a26f1376bf"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/showcase/ue_nightcity.jpg" alt="A city lights up at dusk"></a><br><sub><b>Unreal Engine</b> · A city lights up at dusk</sub></td>
+<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/liquid.mp4?v=cc053f686c"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/showcase/liquid.jpg" alt="Liquid poured over a head, baked"></a><br><sub><b>Blender</b> · Liquid poured over a head, baked</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/ue_bridge.mp4?v=aaef91e2be"><img src="media/showcase/ue_bridge.jpg" alt="A suspension bridge, strung cable by cable"></a><br><sub><b>Unreal Engine</b> · A suspension bridge, strung cable by cable</sub></td>
-<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/fur.mp4?v=b7a6ee1953"><img src="media/showcase/fur.jpg" alt="Thirty thousand hairs from one particle call"></a><br><sub><b>Blender</b> · Thirty thousand hairs from one particle call</sub></td>
+<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/ue_bridge.mp4?v=aaef91e2be"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/showcase/ue_bridge.jpg" alt="A suspension bridge, strung cable by cable"></a><br><sub><b>Unreal Engine</b> · A suspension bridge, strung cable by cable</sub></td>
+<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/fur.mp4?v=b7a6ee1953"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/showcase/fur.jpg" alt="Thirty thousand hairs from one particle call"></a><br><sub><b>Blender</b> · Thirty thousand hairs from one particle call</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/ue_coaster.mp4?v=3735103175"><img src="media/showcase/ue_coaster.jpg" alt="A roller coaster, laid and then ridden"></a><br><sub><b>Unreal Engine</b> · A roller coaster, laid and then ridden</sub></td>
-<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/newyork.mp4?v=fc2bff40f4"><img src="media/showcase/newyork.jpg" alt="Manhattan as a scale model, built in the order its calls ran"></a><br><sub><b>Blender</b> · Manhattan as a scale model, built in the order its calls ran</sub></td>
+<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/ue_coaster.mp4?v=3735103175"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/showcase/ue_coaster.jpg" alt="A roller coaster, laid and then ridden"></a><br><sub><b>Unreal Engine</b> · A roller coaster, laid and then ridden</sub></td>
+<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/newyork.mp4?v=fc2bff40f4"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/showcase/newyork.jpg" alt="Manhattan as a scale model, built in the order its calls ran"></a><br><sub><b>Blender</b> · Manhattan as a scale model, built in the order its calls ran</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/ue_chess.mp4?v=bb581b23f4"><img src="media/showcase/ue_chess.jpg" alt="A chess set, built and then played"></a><br><sub><b>Unreal Engine</b> · A chess set, built and then played</sub></td>
-<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/cloth.mp4?v=241d3158b2"><img src="media/showcase/cloth.jpg" alt="Cloth over a sphere, baked"></a><br><sub><b>Blender</b> · Cloth over a sphere, baked</sub></td>
+<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/ue_chess.mp4?v=bb581b23f4"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/showcase/ue_chess.jpg" alt="A chess set, built and then played"></a><br><sub><b>Unreal Engine</b> · A chess set, built and then played</sub></td>
+<td width="50%" align="center"><a href="https://mifshowcase.store/media/showcase/cloth.mp4?v=241d3158b2"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/showcase/cloth.jpg" alt="Cloth over a sphere, baked"></a><br><sub><b>Blender</b> · Cloth over a sphere, baked</sub></td>
 </tr>
 </table>
 
@@ -66,11 +66,11 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="media/unreal.jpg" alt="An Unreal Engine environment built with MifBridge"><br><sub>Unreal Engine, built with MifBridge</sub></td>
-<td width="50%" align="center"><img src="media/blender.jpg" alt="A Blender scene built with MifBlender"><br><sub>Blender, built with MifBlender</sub></td>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/unreal.jpg" alt="An Unreal Engine environment built with MifBridge"><br><sub>Unreal Engine, built with MifBridge</sub></td>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/blender.jpg" alt="A Blender scene built with MifBlender"><br><sub>Blender, built with MifBlender</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><a href="https://mifshowcase.store/oilrig"><img src="media/oilrig.jpg" alt="The Small Oil Rig FPS Map on open sea"></a><br><sub>A whole game level, built through MifBridge: the <a href="https://mifshowcase.store/oilrig">Small Oil Rig FPS Map</a></sub></td>
+<td colspan="2" align="center"><a href="https://mifshowcase.store/oilrig"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/oilrig.jpg" alt="The Small Oil Rig FPS Map on open sea"></a><br><sub>A whole game level, built through MifBridge: the <a href="https://mifshowcase.store/oilrig">Small Oil Rig FPS Map</a></sub></td>
 </tr>
 </table>
 
