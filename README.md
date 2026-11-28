@@ -6,6 +6,14 @@
 
 **Let AI work in Unreal Engine and Blender. Every change is checked.**
 
+<a href="https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a"><img alt="On Fab" src="https://img.shields.io/badge/Fab-MifBridge%201.4.0-7C4DEB?style=flat-square&labelColor=1a1038"></a>
+<img alt="Unreal Engine 4.27 and 5.3 to 5.8" src="https://img.shields.io/badge/Unreal%20Engine-4.27%20%7C%205.3%20to%205.8-7C4DEB?style=flat-square&labelColor=1a1038">
+<img alt="Blender 3.6 to 5.2" src="https://img.shields.io/badge/Blender-3.6%20to%205.2-7C4DEB?style=flat-square&labelColor=1a1038">
+<img alt="Windows" src="https://img.shields.io/badge/platform-Windows-7C4DEB?style=flat-square&labelColor=1a1038">
+<br>
+<a href="https://lobehub.com/mcp/mifsopo1-mifbridge-community"><img alt="MifBridge on LobeHub" src="https://lobehub.com/badge/mcp/mifsopo1-mifbridge-community"></a>
+<a href="https://mcpservers.org/servers/mifshowcase-store"><img alt="Listed on mcpservers.org" src="https://mcpservers.org/badge.svg"></a>
+
 [Website](https://mifshowcase.store) · [Docs](https://mifshowcase.store/docs) · [All commands](https://mifshowcase.store/api-reference) · [Supported versions](https://mifshowcase.store/engines) · [Showcase](https://mifshowcase.store/showcase) · [Changelog](https://mifshowcase.store/changelog) · [Discord](https://discord.gg/Q493hqFQDQ)
 
 </div>
