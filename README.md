@@ -82,7 +82,7 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 | Blender | 3.6 to 5.2 LTS, through the free MifBlender add-on |
 | Unreal Editor for Fortnite | Preview, through UEFN's own MCP server |
 | Unity and Roblox Studio | Coming in 1.5, a free update |
-| Typed commands | 1,118 Unreal Engine endpoints and 428 Blender operations, 1,667 MCP tools in all |
+| Typed commands | 1.4.0: 1,118 Unreal Engine endpoints and 428 Blender operations, 1,667 MCP tools in all |
 | MCP clients | Claude Code, Claude Desktop, Cursor, Codex and any other MCP client |
 | Safety | Every write read back; edits go through the editor's own undo; read, scratch and full modes set by a person |
 | Network | Listens on 127.0.0.1 only, and every request carries a token |
