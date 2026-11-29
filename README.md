@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://mifshowcase.store"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: AI for Unreal and Blender. Every change is checked." width="100%"></a>
+<a href="https://mifshowcase.store"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: your AI says it's done, MifBridge proves it. Unreal Engine 4.27 and 5.3 to 5.8, UEFN (preview) and Blender 3.6 to 5.2; Unity and Roblox Studio coming in 1.5. mifshowcase.store" width="100%"></a>
 
 # MifBridge
 
@@ -66,8 +66,8 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/unreal.jpg" alt="An Unreal Engine environment built with MifBridge"><br><sub>Unreal Engine, built with MifBridge</sub></td>
-<td width="50%" align="center"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/blender.jpg" alt="A Blender scene built with MifBlender"><br><sub>Blender, built with MifBlender</sub></td>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/unreal.jpg" alt="The Unreal Editor with a floating mossy rock island and two pine trees in the viewport, and the MifBridge panel listing the calls that placed it"><br><sub>Unreal Engine: the island handed over from Blender, with the MifBridge panel</sub></td>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/blender.jpg" alt="Blender with the same floating rock island built from scanned rocks and pines, and the MifBlender panel listing the operations that built it"><br><sub>Blender: the island built through MifBlender, with its panel</sub></td>
 </tr>
 <tr>
 <td colspan="2" align="center"><a href="https://mifshowcase.store/oilrig"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/oilrig.jpg" alt="The Small Oil Rig FPS Map on open sea"></a><br><sub>A whole game level, built through MifBridge: the <a href="https://mifshowcase.store/oilrig">Small Oil Rig FPS Map</a></sub></td>
@@ -80,6 +80,8 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 |---|---|
 | Unreal Engine | 4.27 and 5.3 to 5.8, editor plugin, Windows 64-bit |
 | Blender | 3.6 to 5.2 LTS, through the free MifBlender add-on |
+| Unreal Editor for Fortnite | Preview, through UEFN's own MCP server |
+| Unity and Roblox Studio | Coming in 1.5, a free update |
 | Typed commands | 1,118 Unreal Engine endpoints and 428 Blender operations, 1,667 MCP tools in all |
 | MCP clients | Claude Code, Claude Desktop, Cursor, Codex and any other MCP client |
 | Safety | Every write read back; edits go through the editor's own undo; read, scratch and full modes set by a person |
