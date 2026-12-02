@@ -14,6 +14,7 @@
 <br>
 <a href="https://lobehub.com/mcp/mifsopo1-mifbridge-community"><img alt="LobeHub: A Premium" src="https://img.shields.io/badge/LobeHub-A%20Premium-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 <a href="https://mcpservers.org/servers/mifshowcase-store"><img alt="Listed on mcpservers.org" src="https://mcpservers.org/badge.svg"></a>
+<a href="https://allmcps.com/mcp/mifbridge"><img alt="AllMCPs" src="https://allmcps.com/api/badge/mifbridge"></a>
 
 [Website](https://mifshowcase.store) · [Docs](https://mifshowcase.store/docs) · [All commands](https://mifshowcase.store/api-reference) · [Supported versions](https://mifshowcase.store/engines) · [Showcase](https://mifshowcase.store/showcase) · [Changelog](https://mifshowcase.store/changelog) · [Discord](https://discord.gg/Q493hqFQDQ)
 
