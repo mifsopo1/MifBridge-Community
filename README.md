@@ -10,6 +10,7 @@
 <img alt="Unreal Engine 4.27 and 5.3 to 5.8" src="https://img.shields.io/badge/Unreal%20Engine-4.27%20%7C%205.3%20to%205.8-7C4DEB?style=flat-square&labelColor=1a1038">
 <img alt="Blender 3.6 to 5.2" src="https://img.shields.io/badge/Blender-3.6%20to%205.2-7C4DEB?style=flat-square&labelColor=1a1038">
 <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-7C4DEB?style=flat-square&labelColor=1a1038">
+<a href="https://ccgather.com/leaderboard?u=mifsopo1"><img alt="CCgather: #9 worldwide, December 2026" src="https://img.shields.io/badge/CCgather-%239%20worldwide%20%C2%B7%20Dec%202026-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 <br>
 <a href="https://lobehub.com/mcp/mifsopo1-mifbridge-community"><img alt="LobeHub: A Premium" src="https://img.shields.io/badge/LobeHub-A%20Premium-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 <a href="https://mcpservers.org/servers/mifshowcase-store"><img alt="Listed on mcpservers.org" src="https://mcpservers.org/badge.svg"></a>
