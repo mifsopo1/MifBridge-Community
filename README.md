@@ -160,5 +160,5 @@ No GitHub account? Use the form at [mifshowcase.store/report](https://mifshowcas
 ## License
 
 MifBridge is proprietary software; see [LICENSE](LICENSE) and the plain-English summary at
-[mifshowcase.store/legal](https://mifshowcase.store/legal). MifBlender is under the MIT license. This
+[mifshowcase.store/legal](https://mifshowcase.store/legal). MifBlender's Blender add-on is MIT; its MCP server is free to use but not open source. This
 repository holds documentation only and does not grant any right to the software itself.
