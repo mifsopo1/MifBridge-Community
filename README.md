@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://mifshowcase.store"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: your AI says it's done, MifBridge proves it. Unreal Engine 4.27 and 5.3 to 5.8, UEFN (preview), Blender 3.6 to 5.2 and Unity 2022.3 LTS and Unity 6; Roblox Studio coming in 1.5. mifshowcase.store" width="100%"></a>
+<a href="https://mifshowcase.store/mifbridge?ref=community"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: your AI says it's done, MifBridge proves it. Unreal Engine 4.27 and 5.3 to 5.8, UEFN (preview), Blender 3.6 to 5.2 and Unity 2022.3 LTS and Unity 6; Roblox Studio coming in 1.5. mifshowcase.store" width="100%"></a>
 
 # MifBridge
 
 **Let AI work in Unreal Engine and Blender. Every change is checked.**
 
-<a href="https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a"><img alt="On Fab" src="https://img.shields.io/badge/Fab-MifBridge%201.4.0-7C4DEB?style=flat-square&labelColor=1a1038"></a>
+<a href="https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a"><img alt="On Fab" src="https://img.shields.io/badge/Fab-MifBridge%201.5.3-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 <img alt="Unreal Engine 4.27 and 5.3 to 5.8" src="https://img.shields.io/badge/Unreal%20Engine-4.27%20%7C%205.3%20to%205.8-7C4DEB?style=flat-square&labelColor=1a1038">
 <img alt="Blender 3.6 to 5.2" src="https://img.shields.io/badge/Blender-3.6%20to%205.2-7C4DEB?style=flat-square&labelColor=1a1038">
 <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-7C4DEB?style=flat-square&labelColor=1a1038">
@@ -17,7 +17,7 @@
 <a href="https://allmcps.com/mcp/mifbridge"><img alt="AllMCPs" src="https://allmcps.com/api/badge/mifbridge"></a>
 <a href="https://ko-fi.com/mifsopo"><img alt="Support MifBridge on Ko-fi" src="https://img.shields.io/badge/Ko--fi-support%20the%20project-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 
-[Website](https://mifshowcase.store) · [Docs](https://mifshowcase.store/docs) · [All commands](https://mifshowcase.store/api-reference) · [Supported versions](https://mifshowcase.store/engines) · [Showcase](https://mifshowcase.store/showcase) · [Changelog](https://mifshowcase.store/changelog) · [Discord](https://discord.gg/Q493hqFQDQ)
+[Website](https://mifshowcase.store/mifbridge?ref=community) · [Docs](https://mifshowcase.store/docs) · [All commands](https://mifshowcase.store/api-reference) · [Supported versions](https://mifshowcase.store/engines) · [Showcase](https://mifshowcase.store/showcase) · [Changelog](https://mifshowcase.store/changelog) · [Discord](https://discord.gg/Q493hqFQDQ)
 
 </div>
 
@@ -98,7 +98,7 @@ The website lists every command and the test results behind each number:
 ## Get it
 
 - **MifBridge:** on [Fab](https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a) or on
-  [mifshowcase.store](https://mifshowcase.store/store).
+  [mifshowcase.store](https://mifshowcase.store/store?ref=community).
 - **MifBlender:** free, `pip install mifblender-mcp` or a download from
   [mifshowcase.store/mifblender](https://mifshowcase.store/mifblender).
 
