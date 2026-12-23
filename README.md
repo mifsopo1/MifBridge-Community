@@ -95,6 +95,12 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 The website lists every command and the test results behind each number:
 [all commands](https://mifshowcase.store/api-reference) · [supported versions](https://mifshowcase.store/engines).
 
+## What users say
+
+> "Your MCP is what helps me produce usable output and save cost"
+>
+> A MifBridge user on Discord
+
 ## Get it
 
 - **MifBridge:** on [Fab](https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a) or on
