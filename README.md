@@ -1,44 +1,41 @@
 <div align="center">
 
-<a href="https://mifshowcase.store/mifbridge?ref=community"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: your AI says it's done, MifBridge proves it. Unreal Engine 4.27 and 5.3 to 5.8, UEFN (preview), Blender 3.6 to 5.2 and Unity 2022.3 LTS and Unity 6; Roblox Studio coming in 1.5. mifshowcase.store" width="100%"></a>
+<a href="https://mifshowcase.store/mifbridge?ref=community"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: your AI says it's done, MifBridge proves it. Works with Unreal Engine 4.27 and 5.3 to 5.8, Blender 3.6 to 5.3, Unity 2022.3 LTS and Unity 6, Roblox Studio, Godot 4.3+ and 3.5+, and UEFN in preview." width="100%"></a>
 
-# MifBridge
+<h3>An MCP server that lets Claude and other AI assistants work inside your game engine and Blender, and checks every change.</h3>
 
-**Let AI work in Unreal Engine and Blender. Every change is checked.**
+<a href="https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a"><b>Get MifBridge on Fab</b></a> &nbsp;·&nbsp;
+<a href="https://mifshowcase.store/store?ref=community"><b>Buy direct</b></a> &nbsp;·&nbsp;
+<a href="https://mifshowcase.store/mifblender"><b>MifBlender, free</b></a> &nbsp;·&nbsp;
+<a href="https://mifshowcase.store/docs"><b>Docs</b></a> &nbsp;·&nbsp;
+<a href="https://discord.gg/Q493hqFQDQ"><b>Discord</b></a>
 
-<a href="https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a"><img alt="On Fab" src="https://img.shields.io/badge/Fab-MifBridge%201.5.3-7C4DEB?style=flat-square&labelColor=1a1038"></a>
-<img alt="Unreal Engine 4.27 and 5.3 to 5.8" src="https://img.shields.io/badge/Unreal%20Engine-4.27%20%7C%205.3%20to%205.8-7C4DEB?style=flat-square&labelColor=1a1038">
-<img alt="Blender 3.6 to 5.2" src="https://img.shields.io/badge/Blender-3.6%20to%205.2-7C4DEB?style=flat-square&labelColor=1a1038">
-<img alt="Windows" src="https://img.shields.io/badge/platform-Windows-7C4DEB?style=flat-square&labelColor=1a1038">
-<a href="https://ccgather.com/leaderboard?u=mifsopo1"><img alt="CCgather: #9 worldwide, December 2026" src="https://img.shields.io/badge/CCgather-%239%20worldwide%20%C2%B7%20Dec%202026-7C4DEB?style=flat-square&labelColor=1a1038"></a>
+<a href="https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a"><img alt="On Fab, version 1.5.3" src="https://img.shields.io/badge/Fab-MifBridge%201.5.3-7C4DEB?style=flat-square&labelColor=1a1038"></a>
+<img alt="3,926 tools" src="https://img.shields.io/badge/tools-3%2C926-7C4DEB?style=flat-square&labelColor=1a1038">
+<img alt="1,519 automated test suites" src="https://img.shields.io/badge/test%20suites-1%2C519-7C4DEB?style=flat-square&labelColor=1a1038">
+<a href="https://ccgather.com/leaderboard?u=mifsopo1"><img alt="CCgather: number 9 worldwide, December 2026" src="https://img.shields.io/badge/CCgather-%239%20worldwide%20%C2%B7%20Dec%202026-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 <br>
 <a href="https://lobehub.com/mcp/mifsopo1-mifbridge-community"><img alt="LobeHub: A Premium" src="https://img.shields.io/badge/LobeHub-A%20Premium-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 <a href="https://mcpservers.org/servers/mifshowcase-store"><img alt="Listed on mcpservers.org" src="https://mcpservers.org/badge.svg"></a>
 <a href="https://allmcps.com/mcp/mifbridge"><img alt="AllMCPs" src="https://allmcps.com/api/badge/mifbridge"></a>
 <a href="https://ko-fi.com/mifsopo"><img alt="Support MifBridge on Ko-fi" src="https://img.shields.io/badge/Ko--fi-support%20the%20project-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 
-[Website](https://mifshowcase.store/mifbridge?ref=community) · [Docs](https://mifshowcase.store/docs) · [All commands](https://mifshowcase.store/api-reference) · [Supported versions](https://mifshowcase.store/engines) · [Showcase](https://mifshowcase.store/showcase) · [Changelog](https://mifshowcase.store/changelog) · [Discord](https://discord.gg/Q493hqFQDQ)
-
 </div>
 
 ---
 
-MifBridge lets Claude and other AI assistants work inside Unreal Engine and Blender. It is an MCP server
-(MCP is the Model Context Protocol, the standard way AI apps call tools) with two parts:
+## What it does
 
-- **MifBridge**, a plugin for the Unreal Editor. The AI can build and wire Blueprints, work with assets,
-  levels, materials and sequences, and gets the editor's own answer back. When a Blueprint fails to
-  compile, the AI is told which node and pin caused it.
-- **MifBlender**, a free Blender add-on under the MIT license. The AI can model, unwrap UVs, rig, light,
-  animate, build Geometry Nodes and render. Each operation checks what it is given and refuses a bad
-  value with the values that would work.
+<img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/how.jpg" alt="You ask in plain words. MifBridge does it in the editor you have open. It looks again at what the editor really holds. You get the truth: what changed, what did not, and why." width="100%">
 
-After every change, MifBridge looks at the editor to confirm the change really happened and tells the AI
-exactly what it found. If a change did not happen, the AI is told that too.
+AI assistants often say a job is finished when it is not. MifBridge reads the editor back after every change, so the
+AI finds out about its own mistakes and fixes them. A Blueprint that fails to compile comes back with the node and the
+pin that caused it. A wrong value comes back with the values that would work.
 
-You stay in charge of what the AI may do. MifBridge has three levels: read (look only), scratch (it can
-make changes but cannot save them or run risky commands) and full. Only a person can change the level,
-in the editor.
+- **Works in the editor you have open.** Blueprints, materials, levels, sequences, UI, models, rigs, lighting and more.
+- **You set the limits.** Read only, scratch (it can try things but not save) or full. Only a person can change the level.
+- **Undo works.** Changes go through the editor's own undo.
+- **Stays on your PC.** The bridge listens on 127.0.0.1 only, and every request needs a token.
 
 ## See it work
 
@@ -65,6 +62,32 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 
 <p align="center"><a href="https://mifshowcase.store/showcase"><b>See every showcase video</b></a></p>
 
+## What it works with
+
+| Program | Versions | What the AI gets |
+|---|---|---|
+| **Unreal Engine** | 4.27 and 5.3 to 5.8 | 2,327 operations: Blueprints, materials, levels, sequences, UI, animation, MetaHumans |
+| **Blender** | 3.6 to 5.3 | 721 operations: modeling, UVs, rigging, Geometry Nodes, lighting, rendering |
+| **Unity** | 2022.3 LTS and Unity 6 | 427 tools in the package on sale |
+| **Roblox Studio** | Windows | 300 tools, each write one undo step, with play tests |
+| **Godot** | 4.3 and newer, 3.5 and newer | 424 tools, through its own add-ons |
+| **UEFN** | Preview | 141 tools: Verse, UI, assets and an island check before publishing |
+
+Another 13 programs come as previews you switch on yourself: Defold, GameMaker, Bevy, GIMP, Krita, Phaser, PlayCanvas,
+Cocos Creator, Figma, Construct 3, Tiled, LDtk and Minecraft: Java Edition.
+[How each one was tested](https://mifshowcase.store/engines).
+
+**AI apps:** setup is written for you for Claude Code, Claude Desktop, Cursor and Codex. Any other MCP client works too.
+
+## Which one do I need?
+
+| | MifBlender | MifBridge |
+|---|---|---|
+| Price | Free | One-time purchase, source included |
+| Works in | Blender | Unreal Engine, Unity, Roblox Studio, Godot, UEFN and Blender |
+| Sends models from Blender to your engine | No | Yes |
+| Get it | [`pip install mifblender-mcp`](https://mifshowcase.store/mifblender) | [Fab](https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a) or [mifshowcase.store](https://mifshowcase.store/store?ref=community) |
+
 ## In the editor
 
 <table>
@@ -77,38 +100,13 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 </tr>
 </table>
 
-## At a glance
-
-| | MifBridge 1.4.0 |
-|---|---|
-| Unreal Engine | 4.27 and 5.3 to 5.8, editor plugin, Windows 64-bit |
-| Blender | 3.6 to 5.2 LTS, through the free MifBlender add-on |
-| Unreal Editor for Fortnite | Preview, through UEFN's own MCP server |
-| Unity | 2022.3 LTS and Unity 6, editor package |
-| Roblox Studio | Coming in 1.5, a free update |
-| Typed commands | 1.4.0: 1,118 Unreal Engine endpoints, 428 Blender operations and 427 Unity tools, 1,667 MCP tools in all |
-| MCP clients | Claude Code, Claude Desktop, Cursor, Codex and any other MCP client |
-| Safety | Every write read back; edits go through the editor's own undo; read, scratch and full modes set by a person |
-| Network | Listens on 127.0.0.1 only, and every request carries a token |
-| License | Paid, one-time, full source included. MifBlender is free, and its Blender add-on is MIT |
-
-The website lists every command and the test results behind each number:
-[all commands](https://mifshowcase.store/api-reference) · [supported versions](https://mifshowcase.store/engines).
-
 ## What users say
 
 > "Your MCP is what helps me produce usable output and save cost"
 >
 > A MifBridge user on Discord
 
-## Get it
-
-- **MifBridge:** on [Fab](https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a) or on
-  [mifshowcase.store](https://mifshowcase.store/store?ref=community).
-- **MifBlender:** free, `pip install mifblender-mcp` or a download from
-  [mifshowcase.store/mifblender](https://mifshowcase.store/mifblender).
-
-## Install
+## Set up in Unreal
 
 1. Install MifBridge from Fab into your engine, or put the store download at
    `<YourProject>/Plugins/MifBridge/` and build your project's Editor target with the editor closed. Open the
@@ -142,15 +140,13 @@ The website lists every command and the test results behind each number:
    <folder with the .uproject> --client cursor` writes that entry for you (`claude-desktop` or `codex` for
    the others).
 
-Full steps: [installation](https://mifshowcase.store/docs/installation) ·
-[MCP server](https://mifshowcase.store/docs/mcp-server).
+Other programs and full steps: [installation](https://mifshowcase.store/docs/installation) ·
+[MCP server](https://mifshowcase.store/docs/mcp-server) · [every command](https://mifshowcase.store/api-reference).
 
-## About this repository
+## Something went wrong?
 
-The MifBridge source code is private. This repository is its public home: it holds the links above and a
-place to report bugs.
-
-## Reporting a bug
+This repository is MifBridge's public home and the place for bug reports. The source code itself is private and comes
+with the plugin.
 
 [Open a Bridge report](../../issues/new?template=bridge-report.yml). The form asks for one JSON block: the
 command you called, what you sent, what you expected and what actually happened.
@@ -162,6 +158,13 @@ asset, say so in the notes, because that one needs a person to look at it.
 
 No GitHub account? Use the form at [mifshowcase.store/report](https://mifshowcase.store/report), or ask in
 [Discord](https://discord.gg/Q493hqFQDQ).
+
+## Links
+
+[Website](https://mifshowcase.store/mifbridge?ref=community) · [Changelog](https://mifshowcase.store/changelog) ·
+[Roadmap](https://mifshowcase.store/roadmap) · [How it compares](https://mifshowcase.store/compare) ·
+[Common questions](https://mifshowcase.store/faq) · [Test results](https://mifshowcase.store/verification) ·
+[Small Oil Rig FPS Map](https://mifshowcase.store/oilrig)
 
 ## License
 
