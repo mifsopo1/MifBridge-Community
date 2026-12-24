@@ -85,7 +85,7 @@ Cocos Creator, Figma, Construct 3, Tiled, LDtk and Minecraft: Java Edition.
 |---|---|---|
 | Price | Free | One-time purchase, source included |
 | Works in | Blender | Unreal Engine, Unity, Roblox Studio, Godot, UEFN and Blender |
-| Sends models from Blender to your engine | No | Yes |
+| Also in the download | | The MifBlender add-on |
 | Get it | [`pip install mifblender-mcp`](https://mifshowcase.store/mifblender) | [Fab](https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a) or [mifshowcase.store](https://mifshowcase.store/store?ref=community) |
 
 ## In the editor
