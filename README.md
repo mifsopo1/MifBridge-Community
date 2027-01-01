@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://mifshowcase.store/mifbridge?ref=community"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: your AI says it's done, MifBridge proves it. Works with Unreal Engine 4.27 and 5.3 to 5.8, Blender 3.6 to 5.3, Unity 2022.3 LTS and Unity 6, Roblox Studio, Godot 4.3+ and 3.5+, and UEFN in preview." width="100%"></a>
+<a href="https://mifshowcase.store/mifbridge?ref=community"><img src="https://raw.githubusercontent.com/mifsopo1/MifBridge-Community/main/media/banner.jpg" alt="MifBridge: your AI says it's done, MifBridge proves it. Works with Unreal Engine 4.27 and 5.3 to 5.9, Blender 3.6 to 5.3, Unity 2022.3 LTS and Unity 6, Roblox Studio, Godot 4.3+ and 3.5+, and UEFN in preview." width="100%"></a>
 
 <h3>An MCP server that lets Claude and other AI assistants work inside your game engine and Blender, and checks every change.</h3>
 
@@ -11,8 +11,9 @@
 <a href="https://discord.gg/Q493hqFQDQ"><b>Discord</b></a>
 
 <a href="https://www.fab.com/listings/cfca3a10-c4b4-4737-a029-3bac2703f50a"><img alt="On Fab, version 1.5.3" src="https://img.shields.io/badge/Fab-MifBridge%201.5.3-7C4DEB?style=flat-square&labelColor=1a1038"></a>
-<img alt="3,926 tools" src="https://img.shields.io/badge/tools-3%2C926-7C4DEB?style=flat-square&labelColor=1a1038">
-<img alt="1,519 automated test suites" src="https://img.shields.io/badge/test%20suites-1%2C519-7C4DEB?style=flat-square&labelColor=1a1038">
+<a href="https://mifshowcase.store/store?ref=community"><img alt="On our own store, version 1.6.0" src="https://img.shields.io/badge/Our%20store-MifBridge%201.6.0-7C4DEB?style=flat-square&labelColor=1a1038"></a>
+<img alt="2,408 Unreal operations" src="https://img.shields.io/badge/Unreal%20operations-2%2C408-7C4DEB?style=flat-square&labelColor=1a1038">
+<img alt="1,812 automated test suites" src="https://img.shields.io/badge/test%20suites-1%2C812-7C4DEB?style=flat-square&labelColor=1a1038">
 <a href="https://ccgather.com/leaderboard?u=mifsopo1"><img alt="CCgather: number 9 worldwide, December 2026" src="https://img.shields.io/badge/CCgather-%239%20worldwide%20%C2%B7%20Dec%202026-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 <br>
 <a href="https://lobehub.com/mcp/mifsopo1-mifbridge-community"><img alt="LobeHub: A Premium" src="https://img.shields.io/badge/LobeHub-A%20Premium-7C4DEB?style=flat-square&labelColor=1a1038"></a>
@@ -66,16 +67,20 @@ Each of these was built through MifBridge or MifBlender, one command at a time. 
 
 | Program | Versions | What the AI gets |
 |---|---|---|
-| **Unreal Engine** | 4.27 and 5.3 to 5.8 | 2,327 operations: Blueprints, materials, levels, sequences, UI, animation, MetaHumans |
-| **Blender** | 3.6 to 5.3 | 721 operations: modeling, UVs, rigging, Geometry Nodes, lighting, rendering |
+| **Unreal Engine** | 5.3 to 5.9, and 4.27 | 2,408 operations: Blueprints, materials, levels, sequences, UI, animation, MetaHumans |
+| **Blender** | 3.6 to 5.3 | 750 operations: modeling, UVs, rigging, Geometry Nodes, lighting, rendering |
 | **Unity** | 2022.3 LTS and Unity 6 | 427 tools in the package on sale |
-| **Roblox Studio** | Windows | 300 tools, each write one undo step, with play tests |
-| **Godot** | 4.3 and newer, 3.5 and newer | 424 tools, through its own add-ons |
-| **UEFN** | Preview | 141 tools: Verse, UI, assets and an island check before publishing |
+| **Roblox Studio** | Windows | 309 tools, each write one undo step, with play tests |
+| **Godot** | 4.3 and newer, 3.5 and newer | 428 tools, through its own add-ons |
+| **UEFN** | Preview | 143 tools: Verse, UI, assets and an island check before publishing |
 
-Another 13 programs come as previews you switch on yourself: Defold, GameMaker, Bevy, GIMP, Krita, Phaser, PlayCanvas,
-Cocos Creator, Figma, Construct 3, Tiled, LDtk and Minecraft: Java Edition.
+Another 14 programs come as previews you switch on yourself: Defold, GameMaker, Bevy, GIMP, Krita, Phaser, PlayCanvas,
+Cocos Creator, Figma, Construct 3, Tiled, LDtk, Blockbench and Minecraft: Java Edition.
 [How each one was tested](https://mifshowcase.store/engines).
+
+**Version 1.6.0** has a package of its own for each Unreal version from 5.3 to 5.9. Live tests of it ran in part, on 5.3,
+5.8 and 5.9. For 5.4 to 5.7 it is built and was not tested live. Unreal 4.27 keeps version 1.5.3, and the Unity package is
+1.4.0. Our own store has 1.6.0; Fab still has 1.5.3. [What is new](https://mifshowcase.store/changelog)
 
 **AI apps:** setup is written for you for Claude Code, Claude Desktop, Cursor and Codex. Any other MCP client works too.
 
@@ -111,9 +116,9 @@ Cocos Creator, Figma, Construct 3, Tiled, LDtk and Minecraft: Java Edition.
 1. Install MifBridge from Fab into your engine, or put the store download at
    `<YourProject>/Plugins/MifBridge/` and build your project's Editor target with the editor closed. Open the
    editor: the plugin starts on its own and listens on `127.0.0.1:8791`.
-2. **Claude Code, one button:** in the editor's MifBridge panel, press **SETUP ▸ Set up Claude Code**. It
-   sets up a private Python environment for the server, installs its packages and registers the server
-   with Claude Code using the editor's own port and token.
+2. **One button:** in the editor's MifBridge panel, press **SETUP ▸ Connect your AI ▸ Connect** and pick Claude Code,
+   Claude Desktop, Cursor or Codex (in 1.5.3: **SETUP ▸ Set up Claude Code**, for Claude Code). It sets up a private
+   Python environment for the server, installs its packages and registers the server using the editor's own port and token.
 3. **Any other MCP client:** install the server's packages, then add it to the client's config.
 
    ```bash
